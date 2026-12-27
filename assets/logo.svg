@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 38" fill="none">
+  <rect x="2" y="4" width="30" height="30" rx="7" fill="#1D4ED8"/>
+  <path d="M9 24V18M15 24V14M21 24V19.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="24" cy="11.5" r="2.2" fill="#93C5FD"/>
+  <text x="41" y="20" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#171A1F" letter-spacing="-0.02em">Retention Desk</text>
+  <text x="41" y="31.5" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="9.5" font-weight="500" fill="#5C6470" letter-spacing="0.04em">FUTURE_DS_02</text>
+</svg>

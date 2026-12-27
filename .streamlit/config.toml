@@ -1,0 +1,13 @@
+[theme]
+base="light"
+primaryColor="#1D4ED8"
+backgroundColor="#F7F7F5"
+secondaryBackgroundColor="#FFFFFF"
+textColor="#171A1F"
+font="sans serif"
+
+[server]
+maxUploadSize=50
+
+[client]
+toolbarMode="minimal"

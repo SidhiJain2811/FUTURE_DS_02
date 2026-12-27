@@ -1,0 +1,481 @@
+acct_id,joined_on,is_churned,contract,autopay,region
+TEL-5000,2025-05-11,No,One year,Yes,West
+TEL-5001,2025-06-29,Yes,Two year,No,East
+TEL-5002,2025-10-07,Yes,Month-to-month,No,Central
+TEL-5003,2025-04-22,No,Month-to-month,No,West
+TEL-5004,2024-10-02,No,Two year,No,West
+TEL-5005,2024-11-18,No,Two year,Yes,West
+TEL-5006,2024-09-13,No,One year,No,West
+TEL-5007,2024-09-07,No,Month-to-month,Yes,West
+TEL-5008,2024-11-01,No,Month-to-month,Yes,East
+TEL-5009,2025-02-05,Yes,Month-to-month,No,West
+TEL-5010,2025-06-29,Yes,Month-to-month,No,Central
+TEL-5011,2024-10-24,No,Two year,No,East
+TEL-5012,2024-09-02,No,One year,Yes,East
+TEL-5013,2024-08-03,Yes,Month-to-month,Yes,East
+TEL-5014,2024-09-07,Yes,Month-to-month,No,South
+TEL-5015,2025-01-03,No,Two year,Yes,West
+TEL-5016,2024-12-23,No,One year,Yes,West
+TEL-5017,2024-12-17,No,Month-to-month,No,West
+TEL-5018,2024-11-06,No,Month-to-month,No,West
+TEL-5019,2025-01-13,No,Month-to-month,Yes,South
+TEL-5020,2025-04-20,No,Month-to-month,Yes,East
+TEL-5021,2024-06-23,No,One year,No,East
+TEL-5022,2025-08-20,No,Month-to-month,No,South
+TEL-5023,2024-10-31,No,Month-to-month,Yes,South
+TEL-5024,2024-08-09,No,Month-to-month,No,Central
+TEL-5025,2024-08-27,No,Month-to-month,Yes,South
+TEL-5026,2025-03-01,No,One year,No,Central
+TEL-5027,2025-02-16,No,One year,No,West
+TEL-5028,2024-07-15,Yes,Month-to-month,No,East
+TEL-5029,2025-02-05,No,Month-to-month,No,South
+TEL-5030,2024-09-19,No,One year,Yes,East
+TEL-5031,2025-08-30,No,Two year,Yes,Central
+TEL-5032,2024-11-02,No,Month-to-month,No,South
+TEL-5033,2025-10-13,No,Month-to-month,Yes,Central
+TEL-5034,2025-03-17,No,Two year,No,East
+TEL-5035,2025-09-26,No,Month-to-month,Yes,Central
+TEL-5036,2025-03-05,No,Two year,Yes,West
+TEL-5037,2024-08-02,Yes,Two year,No,Central
+TEL-5038,2025-04-18,No,Month-to-month,Yes,South
+TEL-5039,2025-01-25,Yes,Month-to-month,No,South
+TEL-5040,2025-07-15,No,Two year,Yes,West
+TEL-5041,2024-12-13,Yes,Month-to-month,Yes,West
+TEL-5042,2024-09-02,Yes,Month-to-month,Yes,West
+TEL-5043,2024-07-27,No,Month-to-month,Yes,East
+TEL-5044,2025-06-07,Yes,One year,No,East
+TEL-5045,2024-09-25,No,Two year,Yes,East
+TEL-5046,2025-04-30,No,One year,Yes,West
+TEL-5047,2024-08-07,Yes,Month-to-month,No,West
+TEL-5048,2024-07-10,No,One year,Yes,South
+TEL-5049,2025-05-22,No,One year,Yes,East
+TEL-5050,2024-11-20,Yes,Month-to-month,No,West
+TEL-5051,2025-03-11,No,One year,No,West
+TEL-5052,2024-06-14,No,One year,Yes,West
+TEL-5053,2024-09-03,Yes,Month-to-month,No,West
+TEL-5054,2024-07-16,No,Two year,Yes,West
+TEL-5055,2024-10-18,No,Month-to-month,Yes,East
+TEL-5056,2024-10-20,No,Month-to-month,Yes,West
+TEL-5057,2024-12-05,No,Month-to-month,No,Central
+TEL-5058,2024-09-30,Yes,Month-to-month,Yes,East
+TEL-5059,2025-01-15,Yes,Month-to-month,No,Central
+TEL-5060,2025-08-25,No,Month-to-month,Yes,Central
+TEL-5061,2024-07-14,No,One year,Yes,South
+TEL-5062,2025-08-21,No,One year,No,West
+TEL-5063,2024-12-24,Yes,Month-to-month,No,East
+TEL-5064,2025-03-16,Yes,One year,Yes,West
+TEL-5065,2025-05-02,No,One year,Yes,West
+TEL-5066,2025-06-03,Yes,Month-to-month,No,West
+TEL-5067,2025-09-15,No,Two year,No,East
+TEL-5068,2025-10-13,No,Month-to-month,Yes,Central
+TEL-5069,2024-07-20,Yes,Month-to-month,Yes,East
+TEL-5070,2024-12-23,Yes,Month-to-month,No,West
+TEL-5071,2025-02-25,Yes,Month-to-month,Yes,East
+TEL-5072,2025-02-17,No,Month-to-month,Yes,West
+TEL-5073,2025-10-09,Yes,Month-to-month,Yes,West
+TEL-5074,2025-04-22,No,One year,Yes,East
+TEL-5075,2024-12-19,No,Two year,No,West
+TEL-5076,2025-09-04,No,One year,Yes,Central
+TEL-5077,2025-06-01,Yes,One year,No,East
+TEL-5078,2025-07-04,No,One year,Yes,East
+TEL-5079,2025-04-10,No,One year,Yes,East
+TEL-5080,2024-07-03,Yes,Month-to-month,No,West
+TEL-5081,2025-09-29,No,Month-to-month,Yes,West
+TEL-5082,2025-05-23,Yes,Month-to-month,Yes,Central
+TEL-5083,2024-08-14,Yes,Month-to-month,Yes,West
+TEL-5084,2024-10-04,No,One year,No,Central
+TEL-5085,2024-11-18,No,Month-to-month,No,Central
+TEL-5086,2024-10-06,Yes,Month-to-month,No,Central
+TEL-5087,2025-04-07,No,Month-to-month,No,Central
+TEL-5088,2025-03-01,No,One year,Yes,West
+TEL-5089,2024-09-15,No,Month-to-month,No,West
+TEL-5090,2025-05-15,No,Month-to-month,Yes,West
+TEL-5091,2024-10-22,No,Month-to-month,Yes,West
+TEL-5092,2024-08-19,Yes,Month-to-month,Yes,East
+TEL-5093,2025-09-22,No,One year,Yes,West
+TEL-5094,2024-11-05,No,Month-to-month,Yes,West
+TEL-5095,2024-09-25,Yes,Month-to-month,Yes,South
+TEL-5096,2025-05-25,No,Two year,No,Central
+TEL-5097,2025-06-17,Yes,Month-to-month,No,West
+TEL-5098,2024-08-16,No,One year,No,East
+TEL-5099,2024-06-28,No,One year,Yes,East
+TEL-5100,2025-07-30,No,Month-to-month,Yes,South
+TEL-5101,2025-02-08,Yes,Month-to-month,No,South
+TEL-5102,2025-01-15,No,Month-to-month,Yes,East
+TEL-5103,2024-12-28,Yes,Month-to-month,Yes,West
+TEL-5104,2025-03-20,No,Month-to-month,Yes,Central
+TEL-5105,2025-05-03,No,One year,Yes,West
+TEL-5106,2024-07-11,Yes,Month-to-month,Yes,East
+TEL-5107,2024-10-11,Yes,Month-to-month,No,South
+TEL-5108,2025-09-21,No,One year,No,West
+TEL-5109,2024-08-23,No,Month-to-month,No,South
+TEL-5110,2025-08-28,No,One year,Yes,East
+TEL-5111,2024-12-18,No,Month-to-month,Yes,West
+TEL-5112,2024-09-04,No,One year,No,South
+TEL-5113,2025-03-25,No,Two year,Yes,East
+TEL-5114,2025-04-28,Yes,Month-to-month,No,Central
+TEL-5115,2024-11-22,No,Two year,No,Central
+TEL-5116,2025-07-02,No,Month-to-month,Yes,West
+TEL-5117,2024-07-02,Yes,Month-to-month,Yes,West
+TEL-5118,2024-07-31,Yes,Month-to-month,Yes,East
+TEL-5119,2025-04-07,Yes,Month-to-month,No,South
+TEL-5120,2025-03-16,No,Two year,Yes,East
+TEL-5121,2025-05-16,Yes,Month-to-month,Yes,South
+TEL-5122,2025-07-31,Yes,Month-to-month,Yes,South
+TEL-5123,2025-09-09,No,Two year,No,West
+TEL-5124,2025-02-09,Yes,Month-to-month,No,East
+TEL-5125,2025-02-06,No,One year,No,East
+TEL-5126,2025-09-05,No,Month-to-month,No,Central
+TEL-5127,2025-09-24,No,Two year,Yes,Central
+TEL-5128,2024-06-24,Yes,Month-to-month,Yes,East
+TEL-5129,2025-02-08,No,One year,Yes,South
+TEL-5130,2025-09-03,No,One year,No,South
+TEL-5131,2024-06-26,No,Two year,No,Central
+TEL-5132,2025-10-02,No,Two year,Yes,East
+TEL-5133,2025-06-10,No,One year,No,Central
+TEL-5134,2024-08-17,No,Month-to-month,Yes,South
+TEL-5135,2025-04-17,Yes,Month-to-month,No,East
+TEL-5136,2025-01-02,No,Two year,No,South
+TEL-5137,2024-11-15,No,One year,No,South
+TEL-5138,2025-04-07,No,Two year,No,Central
+TEL-5139,2025-06-03,No,One year,No,South
+TEL-5140,2025-08-21,No,Month-to-month,No,East
+TEL-5141,2024-12-26,Yes,Month-to-month,No,West
+TEL-5142,2024-08-19,Yes,Month-to-month,Yes,West
+TEL-5143,2025-08-06,No,One year,Yes,East
+TEL-5144,2024-11-15,Yes,Month-to-month,No,West
+TEL-5145,2025-06-15,Yes,Month-to-month,No,West
+TEL-5146,2025-07-04,No,One year,No,East
+TEL-5147,2024-06-30,No,Month-to-month,Yes,West
+TEL-5148,2024-12-23,Yes,Month-to-month,Yes,Central
+TEL-5149,2024-07-13,Yes,Month-to-month,Yes,East
+TEL-5150,2025-03-30,No,Month-to-month,No,West
+TEL-5151,2025-07-03,Yes,Month-to-month,Yes,East
+TEL-5152,2025-03-08,No,One year,Yes,West
+TEL-5153,2024-11-09,No,Two year,Yes,South
+TEL-5154,2025-09-30,No,One year,Yes,Central
+TEL-5155,2024-07-13,No,Two year,Yes,South
+TEL-5156,2024-08-10,Yes,Month-to-month,No,East
+TEL-5157,2024-12-01,Yes,Month-to-month,Yes,South
+TEL-5158,2025-09-18,No,Month-to-month,Yes,Central
+TEL-5159,2025-08-22,No,One year,Yes,Central
+TEL-5160,2025-03-10,No,Month-to-month,Yes,West
+TEL-5161,2025-09-20,No,Two year,No,East
+TEL-5162,2025-08-27,No,One year,No,East
+TEL-5163,2025-03-21,No,Two year,No,East
+TEL-5164,2024-07-29,No,Month-to-month,No,West
+TEL-5165,2025-08-24,No,One year,Yes,East
+TEL-5166,2025-04-17,No,Month-to-month,No,Central
+TEL-5167,2024-08-10,Yes,Month-to-month,Yes,East
+TEL-5168,2025-07-26,No,One year,No,East
+TEL-5169,2024-12-17,Yes,Month-to-month,No,Central
+TEL-5170,2025-06-29,Yes,Two year,Yes,Central
+TEL-5171,2024-10-09,No,One year,Yes,Central
+TEL-5172,2024-06-05,No,One year,Yes,East
+TEL-5173,2025-01-13,No,Month-to-month,Yes,East
+TEL-5174,2025-01-13,No,Month-to-month,Yes,West
+TEL-5175,2025-08-06,No,Month-to-month,No,West
+TEL-5176,2024-07-28,No,One year,Yes,East
+TEL-5177,2025-08-31,Yes,Month-to-month,No,East
+TEL-5178,2024-08-16,No,Two year,No,West
+TEL-5179,2025-09-11,No,Two year,Yes,Central
+TEL-5180,2025-05-20,No,Month-to-month,Yes,Central
+TEL-5181,2024-11-27,No,One year,Yes,East
+TEL-5182,2025-09-22,Yes,Month-to-month,Yes,West
+TEL-5183,2024-11-27,Yes,Month-to-month,Yes,East
+TEL-5184,2025-04-14,Yes,Month-to-month,Yes,East
+TEL-5185,2024-06-09,No,Two year,Yes,South
+TEL-5186,2024-07-22,Yes,Two year,No,South
+TEL-5187,2024-11-24,Yes,Month-to-month,No,Central
+TEL-5188,2024-09-30,Yes,Month-to-month,Yes,East
+TEL-5189,2024-09-22,Yes,Month-to-month,No,East
+TEL-5190,2024-12-07,No,Month-to-month,No,South
+TEL-5191,2025-04-01,No,Month-to-month,Yes,Central
+TEL-5192,2024-08-02,No,Two year,Yes,West
+TEL-5193,2025-06-12,No,Two year,Yes,South
+TEL-5194,2025-07-29,Yes,Month-to-month,Yes,West
+TEL-5195,2025-07-23,No,Two year,No,South
+TEL-5196,2024-09-06,No,One year,No,West
+TEL-5197,2025-08-15,No,One year,No,Central
+TEL-5198,2024-08-04,No,Two year,Yes,South
+TEL-5199,2024-07-24,No,Month-to-month,No,East
+TEL-5200,2025-05-29,Yes,Month-to-month,Yes,East
+TEL-5201,2025-06-16,Yes,Month-to-month,Yes,Central
+TEL-5202,2024-08-03,No,One year,Yes,West
+TEL-5203,2024-12-25,Yes,Month-to-month,No,West
+TEL-5204,2024-12-23,Yes,Month-to-month,No,East
+TEL-5205,2025-05-28,No,Month-to-month,No,Central
+TEL-5206,2025-02-13,No,Month-to-month,No,West
+TEL-5207,2025-03-28,No,Month-to-month,Yes,Central
+TEL-5208,2024-07-11,No,Month-to-month,Yes,South
+TEL-5209,2025-10-02,No,Two year,No,South
+TEL-5210,2025-03-05,No,One year,No,Central
+TEL-5211,2025-05-01,No,Month-to-month,Yes,South
+TEL-5212,2025-01-27,No,Two year,Yes,Central
+TEL-5213,2024-10-02,No,Two year,No,Central
+TEL-5214,2025-05-01,No,Month-to-month,Yes,Central
+TEL-5215,2024-10-23,No,One year,Yes,South
+TEL-5216,2024-09-18,No,Month-to-month,Yes,West
+TEL-5217,2025-03-04,Yes,Month-to-month,Yes,West
+TEL-5218,2024-11-26,No,One year,No,South
+TEL-5219,2025-08-22,Yes,Month-to-month,No,East
+TEL-5220,2025-04-26,No,Month-to-month,Yes,East
+TEL-5221,2024-12-04,No,Month-to-month,Yes,East
+TEL-5222,2024-06-18,Yes,Month-to-month,No,East
+TEL-5223,2024-11-18,Yes,Month-to-month,Yes,West
+TEL-5224,2024-07-28,No,Two year,Yes,East
+TEL-5225,2024-09-18,Yes,Month-to-month,Yes,West
+TEL-5226,2024-10-20,Yes,Month-to-month,No,West
+TEL-5227,2025-04-23,Yes,One year,No,South
+TEL-5228,2024-07-24,No,Month-to-month,Yes,West
+TEL-5229,2024-08-21,Yes,One year,No,West
+TEL-5230,2024-06-20,Yes,Month-to-month,No,Central
+TEL-5231,2025-09-02,No,Month-to-month,Yes,South
+TEL-5232,2025-10-07,Yes,Month-to-month,No,South
+TEL-5233,2024-10-28,No,Month-to-month,Yes,West
+TEL-5234,2025-01-14,No,One year,No,Central
+TEL-5235,2024-10-29,Yes,One year,No,East
+TEL-5236,2025-02-22,No,Month-to-month,Yes,East
+TEL-5237,2025-03-03,Yes,Month-to-month,No,West
+TEL-5238,2024-10-06,No,Two year,No,Central
+TEL-5239,2025-04-19,Yes,Month-to-month,Yes,East
+TEL-5240,2024-06-04,No,Month-to-month,No,West
+TEL-5241,2025-04-19,No,One year,No,East
+TEL-5242,2025-06-11,No,Month-to-month,No,West
+TEL-5243,2024-06-27,No,Two year,No,South
+TEL-5244,2025-05-28,No,Month-to-month,Yes,East
+TEL-5245,2025-06-04,No,Two year,Yes,East
+TEL-5246,2025-09-30,No,Month-to-month,Yes,East
+TEL-5247,2025-07-09,Yes,Month-to-month,No,West
+TEL-5248,2024-06-11,Yes,Month-to-month,No,West
+TEL-5249,2024-07-11,No,Two year,No,East
+TEL-5250,2024-08-08,No,Month-to-month,Yes,East
+TEL-5251,2025-03-18,No,Month-to-month,No,South
+TEL-5252,2025-05-23,No,Two year,No,Central
+TEL-5253,2025-04-26,Yes,Month-to-month,No,East
+TEL-5254,2024-11-13,No,Month-to-month,No,West
+TEL-5255,2024-09-09,No,Month-to-month,Yes,West
+TEL-5256,2024-07-02,No,Two year,Yes,West
+TEL-5257,2024-12-05,Yes,Month-to-month,Yes,South
+TEL-5258,2024-10-29,No,Month-to-month,Yes,East
+TEL-5259,2024-10-30,No,Two year,Yes,Central
+TEL-5260,2024-07-14,No,One year,No,East
+TEL-5261,2024-10-24,No,Month-to-month,Yes,West
+TEL-5262,2025-07-24,No,One year,Yes,West
+TEL-5263,2024-09-29,Yes,Month-to-month,Yes,West
+TEL-5264,2025-08-13,Yes,Month-to-month,No,West
+TEL-5265,2024-07-14,Yes,Month-to-month,No,Central
+TEL-5266,2025-04-15,No,One year,Yes,West
+TEL-5267,2024-07-24,Yes,One year,No,East
+TEL-5268,2024-12-10,No,Month-to-month,No,South
+TEL-5269,2025-09-20,Yes,Month-to-month,No,South
+TEL-5270,2025-06-20,Yes,Month-to-month,No,West
+TEL-5271,2025-02-12,No,One year,No,Central
+TEL-5272,2025-04-12,No,One year,No,West
+TEL-5273,2025-04-27,Yes,One year,Yes,West
+TEL-5274,2025-07-01,No,Two year,No,East
+TEL-5275,2025-03-24,No,Two year,Yes,Central
+TEL-5276,2025-02-11,No,Two year,Yes,East
+TEL-5277,2024-07-08,No,One year,No,South
+TEL-5278,2025-09-23,Yes,Month-to-month,No,West
+TEL-5279,2025-03-11,No,One year,No,South
+TEL-5280,2024-10-24,Yes,Month-to-month,No,West
+TEL-5281,2024-08-07,No,Month-to-month,No,South
+TEL-5282,2025-03-30,Yes,Month-to-month,No,East
+TEL-5283,2025-06-27,No,Month-to-month,No,West
+TEL-5284,2025-07-10,No,One year,Yes,Central
+TEL-5285,2025-08-17,No,Month-to-month,Yes,West
+TEL-5286,2025-08-21,No,Month-to-month,Yes,East
+TEL-5287,2025-04-08,No,Two year,No,West
+TEL-5288,2025-09-17,No,One year,No,South
+TEL-5289,2024-07-08,Yes,Month-to-month,No,Central
+TEL-5290,2024-12-15,Yes,Month-to-month,Yes,South
+TEL-5291,2025-01-28,Yes,Month-to-month,No,West
+TEL-5292,2025-05-16,No,Two year,No,East
+TEL-5293,2024-10-28,Yes,Month-to-month,No,South
+TEL-5294,2024-10-24,No,Two year,Yes,West
+TEL-5295,2025-08-26,Yes,Month-to-month,No,West
+TEL-5296,2025-04-21,No,One year,No,East
+TEL-5297,2025-04-14,Yes,Month-to-month,Yes,East
+TEL-5298,2024-09-01,No,Month-to-month,Yes,South
+TEL-5299,2025-02-06,Yes,Month-to-month,Yes,West
+TEL-5300,2024-12-28,No,Month-to-month,Yes,South
+TEL-5301,2025-04-07,No,Two year,Yes,South
+TEL-5302,2025-09-04,No,One year,No,East
+TEL-5303,2024-10-18,No,Month-to-month,No,West
+TEL-5304,2025-07-11,No,One year,No,West
+TEL-5305,2025-04-13,No,Month-to-month,Yes,South
+TEL-5306,2025-02-04,No,Two year,Yes,East
+TEL-5307,2025-09-19,No,Month-to-month,No,East
+TEL-5308,2024-08-13,No,Month-to-month,No,South
+TEL-5309,2025-05-06,Yes,Month-to-month,No,West
+TEL-5310,2024-12-17,No,Month-to-month,No,East
+TEL-5311,2025-05-08,Yes,Two year,No,East
+TEL-5312,2024-08-09,Yes,Month-to-month,No,South
+TEL-5313,2025-06-04,Yes,Month-to-month,No,East
+TEL-5314,2024-07-05,No,Two year,Yes,Central
+TEL-5315,2024-11-22,No,Month-to-month,Yes,West
+TEL-5316,2025-08-28,No,Month-to-month,No,South
+TEL-5317,2025-04-13,No,One year,Yes,East
+TEL-5318,2025-02-01,No,Month-to-month,Yes,Central
+TEL-5319,2024-11-13,No,Two year,Yes,South
+TEL-5320,2024-07-15,No,One year,No,Central
+TEL-5321,2024-07-26,Yes,Month-to-month,Yes,Central
+TEL-5322,2025-05-25,No,Month-to-month,No,South
+TEL-5323,2024-10-16,Yes,Month-to-month,No,East
+TEL-5324,2024-07-08,No,Month-to-month,No,South
+TEL-5325,2025-01-06,No,One year,Yes,South
+TEL-5326,2024-12-16,Yes,One year,No,East
+TEL-5327,2025-09-22,Yes,Month-to-month,No,West
+TEL-5328,2024-09-24,No,One year,Yes,South
+TEL-5329,2024-10-12,Yes,Month-to-month,No,Central
+TEL-5330,2024-08-22,No,Two year,Yes,East
+TEL-5331,2024-09-03,Yes,Month-to-month,No,East
+TEL-5332,2025-02-22,No,Two year,No,West
+TEL-5333,2024-09-20,Yes,Month-to-month,No,West
+TEL-5334,2025-05-26,Yes,Month-to-month,No,East
+TEL-5335,2025-07-14,Yes,Month-to-month,Yes,East
+TEL-5336,2025-01-30,No,Two year,No,Central
+TEL-5337,2024-09-28,No,Two year,No,West
+TEL-5338,2025-07-16,No,One year,Yes,Central
+TEL-5339,2025-09-27,Yes,Month-to-month,No,East
+TEL-5340,2025-09-02,No,One year,No,West
+TEL-5341,2025-09-04,Yes,Month-to-month,Yes,East
+TEL-5342,2025-07-09,No,One year,No,East
+TEL-5343,2025-06-05,Yes,Month-to-month,Yes,Central
+TEL-5344,2025-09-22,Yes,Two year,Yes,East
+TEL-5345,2024-11-17,No,One year,Yes,South
+TEL-5346,2025-09-08,Yes,Month-to-month,Yes,West
+TEL-5347,2024-06-11,No,One year,Yes,West
+TEL-5348,2025-07-22,No,Month-to-month,Yes,West
+TEL-5349,2024-11-15,No,Month-to-month,No,East
+TEL-5350,2024-10-25,Yes,Month-to-month,Yes,South
+TEL-5351,2025-05-04,No,Month-to-month,No,East
+TEL-5352,2024-08-27,Yes,Month-to-month,Yes,South
+TEL-5353,2025-10-10,No,One year,Yes,East
+TEL-5354,2025-05-30,No,One year,No,West
+TEL-5355,2024-06-10,Yes,Month-to-month,Yes,West
+TEL-5356,2025-07-28,No,Two year,Yes,East
+TEL-5357,2024-07-24,No,Two year,No,East
+TEL-5358,2025-07-17,No,Month-to-month,Yes,East
+TEL-5359,2025-07-12,Yes,Month-to-month,Yes,East
+TEL-5360,2025-04-18,Yes,Two year,No,Central
+TEL-5361,2025-03-28,Yes,Month-to-month,Yes,Central
+TEL-5362,2025-07-20,No,Month-to-month,No,East
+TEL-5363,2025-07-31,No,Two year,Yes,East
+TEL-5364,2025-05-20,No,One year,Yes,South
+TEL-5365,2024-08-25,No,Two year,Yes,Central
+TEL-5366,2025-04-29,No,Two year,Yes,South
+TEL-5367,2024-09-09,Yes,Month-to-month,No,Central
+TEL-5368,2024-06-24,Yes,One year,No,Central
+TEL-5369,2024-08-15,No,Two year,No,South
+TEL-5370,2025-01-17,No,Month-to-month,Yes,South
+TEL-5371,2025-09-25,Yes,Month-to-month,No,South
+TEL-5372,2024-06-17,No,Month-to-month,No,West
+TEL-5373,2024-07-08,No,One year,Yes,West
+TEL-5374,2024-07-17,No,One year,Yes,East
+TEL-5375,2024-09-04,No,Two year,Yes,South
+TEL-5376,2025-02-26,No,Month-to-month,Yes,Central
+TEL-5377,2025-07-16,No,One year,Yes,West
+TEL-5378,2024-06-24,No,Month-to-month,Yes,Central
+TEL-5379,2025-07-08,No,Two year,No,West
+TEL-5380,2025-08-31,No,One year,Yes,West
+TEL-5381,2024-07-10,No,One year,Yes,East
+TEL-5382,2025-01-12,No,Month-to-month,No,West
+TEL-5383,2025-07-13,No,Month-to-month,Yes,East
+TEL-5384,2025-05-16,Yes,Month-to-month,Yes,East
+TEL-5385,2024-09-01,No,Two year,Yes,Central
+TEL-5386,2024-08-13,No,Month-to-month,No,Central
+TEL-5387,2025-01-09,No,Two year,Yes,South
+TEL-5388,2025-07-29,Yes,Month-to-month,No,East
+TEL-5389,2025-09-18,Yes,Month-to-month,No,South
+TEL-5390,2025-01-26,Yes,Month-to-month,No,Central
+TEL-5391,2025-02-20,Yes,Month-to-month,No,East
+TEL-5392,2025-03-07,Yes,Month-to-month,No,South
+TEL-5393,2025-02-01,Yes,Month-to-month,No,West
+TEL-5394,2025-04-21,Yes,Month-to-month,Yes,West
+TEL-5395,2024-10-15,No,One year,Yes,South
+TEL-5396,2025-02-25,Yes,Month-to-month,Yes,Central
+TEL-5397,2025-04-03,No,One year,No,West
+TEL-5398,2025-03-09,No,One year,Yes,South
+TEL-5399,2025-10-01,Yes,Month-to-month,No,West
+TEL-5400,2025-06-08,No,Month-to-month,Yes,East
+TEL-5401,2025-06-03,No,Month-to-month,No,East
+TEL-5402,2025-07-09,Yes,Month-to-month,Yes,East
+TEL-5403,2025-02-19,Yes,Month-to-month,No,Central
+TEL-5404,2024-11-01,No,One year,Yes,West
+TEL-5405,2025-02-23,Yes,Month-to-month,No,South
+TEL-5406,2025-09-05,No,Two year,No,South
+TEL-5407,2025-08-14,No,One year,Yes,West
+TEL-5408,2024-11-24,Yes,Month-to-month,No,Central
+TEL-5409,2025-01-28,No,One year,No,Central
+TEL-5410,2024-10-15,Yes,Month-to-month,No,West
+TEL-5411,2024-06-07,Yes,Month-to-month,No,South
+TEL-5412,2024-11-03,No,Two year,Yes,South
+TEL-5413,2024-07-21,Yes,Month-to-month,No,Central
+TEL-5414,2024-11-27,No,Month-to-month,No,South
+TEL-5415,2024-06-27,No,Two year,No,South
+TEL-5416,2024-11-06,No,Two year,No,East
+TEL-5417,2025-05-24,Yes,Month-to-month,No,South
+TEL-5418,2025-07-27,No,One year,Yes,Central
+TEL-5419,2025-08-18,No,One year,No,South
+TEL-5420,2025-03-08,No,One year,Yes,West
+TEL-5421,2025-03-01,No,Month-to-month,No,Central
+TEL-5422,2025-09-27,No,Two year,Yes,East
+TEL-5423,2025-03-05,Yes,Month-to-month,No,West
+TEL-5424,2024-07-12,Yes,Month-to-month,Yes,East
+TEL-5425,2025-09-11,No,Month-to-month,Yes,Central
+TEL-5426,2025-04-03,No,Month-to-month,Yes,Central
+TEL-5427,2025-04-30,No,Month-to-month,Yes,East
+TEL-5428,2024-07-19,No,Month-to-month,No,West
+TEL-5429,2025-01-21,No,Month-to-month,Yes,West
+TEL-5430,2025-01-16,No,Two year,Yes,West
+TEL-5431,2025-07-13,No,Month-to-month,Yes,South
+TEL-5432,2024-12-09,No,Month-to-month,Yes,East
+TEL-5433,2024-11-19,No,Two year,Yes,East
+TEL-5434,2025-05-07,No,Month-to-month,Yes,East
+TEL-5435,2024-06-08,No,One year,No,East
+TEL-5436,2025-06-08,No,Month-to-month,No,West
+TEL-5437,2024-06-04,No,One year,No,West
+TEL-5438,2024-09-28,No,Month-to-month,Yes,East
+TEL-5439,2025-02-04,No,Month-to-month,Yes,West
+TEL-5440,2024-09-05,No,One year,Yes,South
+TEL-5441,2024-06-18,Yes,Month-to-month,No,West
+TEL-5442,2024-12-27,No,Month-to-month,Yes,East
+TEL-5443,2025-05-20,No,Month-to-month,Yes,Central
+TEL-5444,2024-09-29,No,One year,No,East
+TEL-5445,2024-10-16,No,Month-to-month,Yes,South
+TEL-5446,2025-05-05,No,One year,No,Central
+TEL-5447,2025-09-17,No,One year,No,West
+TEL-5448,2025-02-14,Yes,Month-to-month,No,East
+TEL-5449,2025-03-07,No,Two year,Yes,West
+TEL-5450,2025-07-19,No,Two year,Yes,West
+TEL-5451,2024-07-04,No,Month-to-month,No,East
+TEL-5452,2025-10-04,Yes,Month-to-month,Yes,West
+TEL-5453,2025-01-24,Yes,Month-to-month,Yes,West
+TEL-5454,2024-12-07,No,Two year,Yes,Central
+TEL-5455,2025-04-05,No,Month-to-month,Yes,Central
+TEL-5456,2025-08-30,No,Month-to-month,Yes,South
+TEL-5457,2025-09-12,No,Two year,No,West
+TEL-5458,2025-06-24,No,One year,No,Central
+TEL-5459,2025-01-28,Yes,Month-to-month,Yes,East
+TEL-5460,2024-08-14,No,One year,No,South
+TEL-5461,2024-09-04,Yes,One year,No,Central
+TEL-5462,2025-07-23,Yes,Month-to-month,Yes,East
+TEL-5463,2024-08-02,No,Month-to-month,No,East
+TEL-5464,2025-01-27,No,One year,Yes,Central
+TEL-5465,2024-12-21,Yes,Month-to-month,No,West
+TEL-5466,2025-05-21,No,Two year,Yes,East
+TEL-5467,2024-11-19,No,Month-to-month,Yes,West
+TEL-5468,2025-05-18,No,One year,No,Central
+TEL-5469,2025-02-10,No,One year,No,East
+TEL-5470,2025-08-17,Yes,Month-to-month,Yes,West
+TEL-5471,2024-09-02,No,Month-to-month,No,West
+TEL-5472,2025-06-16,No,Two year,No,Central
+TEL-5473,2025-05-27,No,One year,Yes,South
+TEL-5474,2025-07-18,Yes,Month-to-month,Yes,East
+TEL-5475,2025-02-01,No,Month-to-month,Yes,Central
+TEL-5476,2024-11-08,No,Month-to-month,No,Central
+TEL-5477,2025-02-14,Yes,Month-to-month,Yes,South
+TEL-5478,2025-09-30,Yes,Month-to-month,Yes,East
+TEL-5479,2024-09-06,No,One year,Yes,East
